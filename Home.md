@@ -1,5 +1,7 @@
 #Bienvenue sur le wiki de **Redirection**!
 
+On peut trouver ici toutes les informations utiles sur le jeu.
+
 ##Fonctionnalités
 -[Éditeur de Niveaux](https://github.com/Tybau/Redirection/wiki/%C3%89diteur-de-niveaux)
 
